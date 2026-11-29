@@ -1,0 +1,141 @@
+[submodule "libs/AampSharp"]
+	path = libs/AampSharp
+	url = https://github.com/BladesawStudios/AampSharp.git
+	branch = main
+[submodule "libs/BFontSharp"]
+	path = libs/BFontSharp
+	url = https://github.com/BladesawStudios/BFontSharp.git
+	branch = main
+[submodule "libs/BancSharp"]
+	path = libs/BancSharp
+	url = https://github.com/BladesawStudios/BancSharp.git
+	branch = main
+[submodule "libs/BecoSharp"]
+	path = libs/BecoSharp
+	url = https://github.com/BladesawStudios/BecoSharp.git
+	branch = main
+[submodule "libs/BfAudioSharp"]
+	path = libs/BfAudioSharp
+	url = https://github.com/BladesawStudios/BfAudioSharp.git
+	branch = main
+[submodule "libs/BfShaderSharp"]
+	path = libs/BfShaderSharp
+	url = https://github.com/BladesawStudios/BfShaderSharp.git
+	branch = main
+[submodule "libs/BfresSharp"]
+	path = libs/BfresSharp
+	url = https://github.com/BladesawStudios/BfresSharp.git
+	branch = main
+[submodule "libs/BlytSharp"]
+	path = libs/BlytSharp
+	url = https://github.com/BladesawStudios/BlytSharp.git
+	branch = main
+[submodule "libs/BntxSharp"]
+	path = libs/BntxSharp
+	url = https://github.com/BladesawStudios/BntxSharp.git
+	branch = main
+[submodule "libs/BymlSharp"]
+	path = libs/BymlSharp
+	url = https://github.com/BladesawStudios/BymlSharp.git
+	branch = main
+[submodule "libs/FlntSharp"]
+	path = libs/FlntSharp
+	url = https://github.com/BladesawStudios/FlntSharp.git
+	branch = main
+[submodule "libs/HexpatSharp"]
+	path = libs/HexpatSharp
+	url = https://github.com/BladesawStudios/HexpatSharp.git
+	branch = main
+[submodule "libs/HkxHbSharp"]
+	path = libs/HkxHbSharp
+	url = https://github.com/BladesawStudios/HkxHbSharp.git
+	branch = main
+[submodule "libs/HkxSharp"]
+	path = libs/HkxSharp
+	url = https://github.com/BladesawStudios/HkxSharp.git
+	branch = main
+[submodule "libs/HkxSimSharp"]
+	path = libs/HkxSimSharp
+	url = https://github.com/BladesawStudios/HkxSimSharp.git
+	branch = main
+[submodule "libs/KingRenderingSharp"]
+	path = libs/KingRenderingSharp
+	url = https://github.com/BladesawStudios/KingRenderingSharp.git
+	branch = main
+[submodule "libs/McSharp"]
+	path = libs/McSharp
+	url = https://github.com/BladesawStudios/McSharp.git
+	branch = main
+[submodule "libs/MiasmaSharp"]
+	path = libs/MiasmaSharp
+	url = https://github.com/BladesawStudios/MiasmaSharp.git
+	branch = main
+[submodule "libs/MsbtSharp"]
+	path = libs/MsbtSharp
+	url = https://github.com/BladesawStudios/MsbtSharp.git
+	branch = main
+[submodule "libs/OwlRenderingSharp"]
+	path = libs/OwlRenderingSharp
+	url = https://github.com/BladesawStudios/OwlRenderingSharp.git
+	branch = main
+[submodule "libs/PhiveSharp"]
+	path = libs/PhiveSharp
+	url = https://github.com/BladesawStudios/PhiveSharp.git
+	branch = main
+[submodule "libs/PtclSharp"]
+	path = libs/PtclSharp
+	url = https://github.com/BladesawStudios/PtclSharp.git
+	branch = main
+[submodule "libs/RstbSharp"]
+	path = libs/RstbSharp
+	url = https://github.com/BladesawStudios/RstbSharp.git
+	branch = main
+[submodule "libs/SarcSharp"]
+	path = libs/SarcSharp
+	url = https://github.com/BladesawStudios/SarcSharp.git
+	branch = main
+[submodule "libs/TexSharp"]
+	path = libs/TexSharp
+	url = https://github.com/BladesawStudios/TexSharp.git
+	branch = main
+[submodule "libs/TscbSharp"]
+	path = libs/TscbSharp
+	url = https://github.com/BladesawStudios/TscbSharp.git
+	branch = main
+[submodule "libs/TxtgSharp"]
+	path = libs/TxtgSharp
+	url = https://github.com/BladesawStudios/TxtgSharp.git
+	branch = main
+[submodule "libs/UMiiSharp"]
+	path = libs/UMiiSharp
+	url = https://github.com/BladesawStudios/UMiiSharp.git
+	branch = main
+[submodule "libs/XLinkSharp"]
+	path = libs/XLinkSharp
+	url = https://github.com/BladesawStudios/XLinkSharp.git
+	branch = main
+[submodule "libs/Yaz0Sharp"]
+	path = libs/Yaz0Sharp
+	url = https://github.com/BladesawStudios/Yaz0Sharp.git
+	branch = main
+[submodule "libs/ZsDicSharp"]
+	path = libs/ZsDicSharp
+	url = https://github.com/BladesawStudios/ZsDicSharp.git
+	branch = main
+[submodule "libs/TotKCave"]
+	path = libs/TotKCave
+	url = https://github.com/BladesawStudios/TotKCave.git
+	branch = main
+[submodule "libs/purah-protocol"]
+	path = libs/purah-protocol
+	url = https://github.com/BladesawStudios/purah-protocol.git
+	branch = main
+[submodule "libs/BfresLibrary"]
+	path = libs/BfresLibrary
+	url = https://github.com/BladesawStudios/BfresLibrary.git
+[submodule "libs/ShaderLibrary"]
+	path = libs/ShaderLibrary
+	url = https://github.com/BladesawStudios/ShaderLibrary.git
+[submodule "libs/ZstdSharp"]
+	path = libs/ZstdSharp
+	url = https://github.com/BladesawStudios/ZstdSharp.git

@@ -1,0 +1,47 @@
+<Project>
+
+  <!--
+    One checkout of each library, side by side in libs/. A library finds its dependencies through a
+    ...LibRoot property that defaults to its own nested submodules; this file points them all here.
+    A property that is already set (on the command line, or by a host) wins.
+
+    Libraries here pick this up through Directory.Build.props, or import it by name from their own.
+    An app that carries this repository as a submodule imports it and uses $(AlberoLibRoot).
+  -->
+
+  <PropertyGroup>
+    <AlberoLibRoot Condition="'$(AlberoLibRoot)' == ''">$(MSBuildThisFileDirectory)libs</AlberoLibRoot>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <AampLibRoot Condition="'$(AampLibRoot)' == ''">$(AlberoLibRoot)</AampLibRoot>
+    <BancLibRoot Condition="'$(BancLibRoot)' == ''">$(AlberoLibRoot)</BancLibRoot>
+    <BntxLibRoot Condition="'$(BntxLibRoot)' == ''">$(AlberoLibRoot)</BntxLibRoot>
+    <BymlLibRoot Condition="'$(BymlLibRoot)' == ''">$(AlberoLibRoot)</BymlLibRoot>
+    <HkxLibRoot Condition="'$(HkxLibRoot)' == ''">$(AlberoLibRoot)</HkxLibRoot>
+    <HkxHbLibRoot Condition="'$(HkxHbLibRoot)' == ''">$(AlberoLibRoot)</HkxHbLibRoot>
+    <HkxSimLibRoot Condition="'$(HkxSimLibRoot)' == ''">$(AlberoLibRoot)</HkxSimLibRoot>
+    <MsbtLibRoot Condition="'$(MsbtLibRoot)' == ''">$(AlberoLibRoot)</MsbtLibRoot>
+    <PhiveLibRoot Condition="'$(PhiveLibRoot)' == ''">$(AlberoLibRoot)</PhiveLibRoot>
+    <PtclLibRoot Condition="'$(PtclLibRoot)' == ''">$(AlberoLibRoot)</PtclLibRoot>
+    <RstbLibRoot Condition="'$(RstbLibRoot)' == ''">$(AlberoLibRoot)</RstbLibRoot>
+    <SarcLibRoot Condition="'$(SarcLibRoot)' == ''">$(AlberoLibRoot)</SarcLibRoot>
+    <TotkCaveLibRoot Condition="'$(TotkCaveLibRoot)' == ''">$(AlberoLibRoot)</TotkCaveLibRoot>
+    <TxtgLibRoot Condition="'$(TxtgLibRoot)' == ''">$(AlberoLibRoot)</TxtgLibRoot>
+    <UMiiLibRoot Condition="'$(UMiiLibRoot)' == ''">$(AlberoLibRoot)</UMiiLibRoot>
+    <XLinkLibRoot Condition="'$(XLinkLibRoot)' == ''">$(AlberoLibRoot)</XLinkLibRoot>
+  </PropertyGroup>
+
+  <!-- Libraries that also reach into the submodules of their submodules have one property per depth. -->
+  <PropertyGroup>
+    <BfresSharpLibRoot Condition="'$(BfresSharpLibRoot)' == ''">$(AlberoLibRoot)</BfresSharpLibRoot>
+    <BfShaderLibRoot Condition="'$(BfShaderLibRoot)' == ''">$(AlberoLibRoot)</BfShaderLibRoot>
+    <BfShaderNestedLibRoot Condition="'$(BfShaderNestedLibRoot)' == ''">$(AlberoLibRoot)</BfShaderNestedLibRoot>
+    <KrsLibRoot Condition="'$(KrsLibRoot)' == ''">$(AlberoLibRoot)</KrsLibRoot>
+    <KrsShaderLibRoot Condition="'$(KrsShaderLibRoot)' == ''">$(AlberoLibRoot)</KrsShaderLibRoot>
+    <OwlLibRoot Condition="'$(OwlLibRoot)' == ''">$(AlberoLibRoot)</OwlLibRoot>
+    <OwlShaderLibRoot Condition="'$(OwlShaderLibRoot)' == ''">$(AlberoLibRoot)</OwlShaderLibRoot>
+    <OwlNestedLibRoot Condition="'$(OwlNestedLibRoot)' == ''">$(AlberoLibRoot)</OwlNestedLibRoot>
+  </PropertyGroup>
+
+</Project>

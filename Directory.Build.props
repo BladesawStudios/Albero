@@ -1,0 +1,6 @@
+<Project>
+
+  <!-- Found by every library under libs/ that has no Directory.Build.props of its own. Keep it to paths. -->
+  <Import Project="$(MSBuildThisFileDirectory)Albero.props" />
+
+</Project>
