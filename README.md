@@ -4,7 +4,7 @@
 
 ---
 
-Every Bladesaw library in one place, one copy of each
+Every Bladesaw library in one place
 
 ## Cloning a project that uses it
 
@@ -12,8 +12,6 @@ Every Bladesaw library in one place, one copy of each
 git submodule update --init vendor/albero
 git -C vendor/albero submodule update --init
 ```
-
-Leave off `--recursive`, or every nested submodule comes back.
 
 ## Adding it to a project
 
@@ -34,7 +32,7 @@ git submodule add https://github.com/BladesawStudios/Albero vendor/albero
 
 ## Updating
 
-`.\update.ps1` moves the libraries to their latest commits, leaving the forks where they are. Build, then commit.
+`.\update.ps1` bumps the libraries to their latest commits.
 
 Libraries are checked out detached, so `git switch main` inside one before editing it.
 
