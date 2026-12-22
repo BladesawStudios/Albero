@@ -1,0 +1,9 @@
+<Project>
+
+  <!-- YamlDotNet 18.1.0, which BfresSharp names, has a published advisory (GHSA-r5w3-c3gf-w53h) that its
+       warnings-as-errors build refuses. Drop this once BfresSharp moves on by itself. -->
+  <ItemGroup>
+    <PackageReference Update="YamlDotNet" Version="18.1.2" />
+  </ItemGroup>
+
+</Project>
